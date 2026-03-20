@@ -1,94 +1,117 @@
-console.log("Hello, JavaScript!");
-let age = 20;
-let name = "Denis";
-let isStudent = true;
+// console.log("Hello, JavaScript!");
+// let age = 20;
+// let name = "Denis";
+// let isStudent = true;
 
-console.log("Name: ", name);
-console.log("Age: ", age);
-console.log("Is student: ", isStudent);
+// console.log("Name: ", name);
+// console.log("Age: ", age);
+// console.log("Is student: ", isStudent);
 
-let value = 10;
-console.log(value);
-value = "Теперь это строка";
-console.log(value);
-value = true;
-console.log(value);
+// let value = 10;
+// console.log(value);
+// value = "Теперь это строка";
+// console.log(value);
+// value = true;
+// console.log(value);
 
-let userName = "Алексей";
-console.log(`Привет, ${userName}!`);
+// let userName = "Алексей";
+// console.log(`Привет, ${userName}!`);
 
-let price = 99.99;
-let temperature = -15;
-let infinity = 1/0;
-let notANumber = 0/0;
-console.log(0.1+0.2);
+// let price = 99.99;
+// let temperature = -15;
+// let infinity = 1/0;
+// let notANumber = 0/0;
+// console.log(0.1+0.2);
 
-let bigNumber = 9007199254740991n;
-let huge = BigInt("123456789012345678901234567890");
+// let bigNumber = 9007199254740991n;
+// let huge = BigInt("123456789012345678901234567890");
 
-let isAlive = true;
-let isWorking = false;
-let isAdult = age > 17;
+// let isAlive = true;
+// let isWorking = false;
+// let isAdult = age > 17;
 
-let x;
-let y = undefined;
+// let x;
+// let y = undefined;
 
-let userData = null;
+// let userData = null;
 
-let id = Symbol("id");
-let person = {
-    name: "Stanislav",
-    age: 30,
-    isStudent: false,
-    sayHello: function() {
-        console.log("Привет!");
-    },
-};
+// let id = Symbol("id");
+// let person = {
+//     name: "Stanislav",
+//     age: 30,
+//     isStudent: false,
+//     sayHello: function() {
+//         console.log("Привет!");
+//     },
+// };
 
-let fruits = ["apple", "banana", "orange"];
-let numbers = [1, 2, 3, 4, 5];
-let mixed = ["text", 42, true, null];
+// let fruits = ["apple", "banana", "orange"];
+// let numbers = [1, 2, 3, 4, 5];
+// let mixed = ["text", 42, true, null];
 
-function sum(a, b) {
-    return a+b;
-};
-let multiply = function(x,y) {
-    return x * y;
-};
+// function sum(a, b) {
+//     return a+b;
+// };
+// let multiply = function(x,y) {
+//     return x * y;
+// };
 
-console.log(sum(5,3));
+// console.log(sum(5,3));
 
-let now = new Date();
-let birthday = new Date("1995-12-17");
-let a = 10;
-let b = 3;
-console.log(a+b);
-console.log(a-b);
-console.log(a*b);
-console.log(a/b);
-console.log(10+"5");
-console.log("10"-5);
+// let now = new Date();
+// let birthday = new Date("1995-12-17");
+// let a = 10;
+// let b = 3;
+// console.log(a+b);
+// console.log(a-b);
+// console.log(a*b);
+// console.log(a/b);
+// console.log(10+"5");
+// console.log("10"-5);
 
-const numbersArray = [1,2,3];
-numbersArray[0] = 10;
-console.log(numbersArray);
-numbersArray=[5,6,7];
+// const numbersArray = [1,2,3];
+// numbersArray[0] = 10;
+// console.log(numbersArray);
+// numbersArray=[5,6,7];
 
-const persons = { name: "Denis", age: 18 };
-persons.age = 50;
-persons.city = "Volgograd";
-console.log(persons);
-person = {name: "Stas" };
+// const persons = { name: "Denis", age: 18 };
+// persons.age = 50;
+// persons.city = "Volgograd";
+// console.log(persons);
+// person = {name: "Stas" };
 
-console.log(typeof "text");
-console.log(typeof 42);
-console.log(typeof true);
-console.log(typeof undefined);
-console.log(typeof null);
-console.log(typeof {});
-console.log(typeof []);
-console.log(typeof function () {});
+// console.log(typeof "text");
+// console.log(typeof 42);
+// console.log(typeof true);
+// console.log(typeof undefined);
+// console.log(typeof null);
+// console.log(typeof {});
+// console.log(typeof []);
+// console.log(typeof function () {});
 
-let numberX = null;
-console.log(numberX === null);
+// let numberX = null;
+// console.log(numberX === null);
 
+let num = 42;
+let str = String(num);
+let str2 = num.toString();
+let str3 = "" + num;
+
+let strNum = "123";
+let int = Number(strNum);
+let int2 = parseInt("42.5");
+let float = parseFloat("3.14");
+let int3 = +"99";
+
+let bool1 = Boolean(1);
+let bool2 = !!1;
+let bool3 = Boolean(0);
+let Bool4 = Boolean("");
+
+console.log("5" + 3);
+console.log("5" - 3);
+console.log("5" * "2");
+console.log(true + 1);
+console.log(false + 1);
+console.log(null + 1);
+console.log(undefined + 1);
